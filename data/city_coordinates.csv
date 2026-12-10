@@ -1,0 +1,21 @@
+city,country,continent,climate_zone,latitude,longitude,api_grid_latitude,api_grid_longitude,elevation_m,timezone,records_returned,missing_dates_count
+New York,United States,North America,Humid Subtropical,40.7128,-74.006,40.738136,-74.04254,32.0,America/New_York,3653,0
+Los Angeles,United States,North America,Mediterranean,34.0522,-118.2437,34.059753,-118.2375,91.0,America/Los_Angeles,3653,0
+Toronto,Canada,North America,Humid Continental,43.6532,-79.3832,43.690685,-79.41174,99.0,America/Toronto,3653,0
+Mexico City,Mexico,North America,Subtropical Highland,19.4326,-99.1332,19.437609,-99.10715,2230.0,America/Mexico_City,3653,0
+Sao Paulo,Brazil,South America,Humid Subtropical,-23.5505,-46.6333,-23.514938,-46.610504,758.0,America/Sao_Paulo,3653,0
+Buenos Aires,Argentina,South America,Humid Subtropical,-34.6037,-58.3816,-34.622143,-58.40909,18.0,America/Argentina/Buenos_Aires,3653,0
+London,United Kingdom,Europe,Temperate Oceanic,51.5074,-0.1278,51.493847,-0.1630249,16.0,Europe/London,3653,0
+Madrid,Spain,Europe,Mediterranean,40.4168,-3.7038,40.386642,-3.6760864,666.0,Europe/Madrid,3653,0
+Reykjavik,Iceland,Europe,Subpolar Oceanic,64.1466,-21.9426,64.077324,-21.957123,7.0,Atlantic/Reykjavik,3653,0
+Moscow,Russia,Europe,Humid Continental,55.7558,37.6173,55.782074,37.576374,140.0,Europe/Moscow,3653,0
+Cairo,Egypt,Africa,Hot Desert,30.0444,31.2357,30.052723,31.190199,22.0,Africa/Cairo,3653,0
+Lagos,Nigeria,Africa,Tropical Savanna,6.5244,3.3792,6.5026364,3.397651,8.0,Africa/Lagos,3653,0
+Cape Town,South Africa,Africa,Mediterranean,-33.9249,18.4241,-33.989456,18.426968,17.0,Africa/Johannesburg,3653,0
+Nairobi,Kenya,Africa,Subtropical Highland,-1.2921,36.8219,-1.3005272,36.824646,1668.0,Africa/Nairobi,3653,0
+Dubai,United Arab Emirates,Asia,Hot Desert,25.2048,55.2708,25.202108,55.302376,6.0,Asia/Dubai,3653,0
+Karachi,Pakistan,Asia,Hot Arid,24.8607,67.0011,24.850615,66.992485,7.0,Asia/Karachi,3653,0
+Mumbai,India,Asia,Tropical Monsoon,19.076,72.8777,19.086115,72.85291,6.0,Asia/Kolkata,3653,0
+Tokyo,Japan,Asia,Humid Subtropical,35.6762,139.6503,35.676624,139.69112,37.0,Asia/Tokyo,3653,0
+Singapore,Singapore,Asia,Tropical Rainforest,1.3521,103.8198,1.3708259,103.80237,46.0,Asia/Singapore,3653,0
+Sydney,Australia,Oceania,Humid Subtropical,-33.8688,151.2093,-33.848858,151.19551,86.0,Australia/Sydney,3653,0
