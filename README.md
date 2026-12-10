@@ -2,6 +2,10 @@
 
 > **BSE Fall 2023 – Data Science Semester Project** | End-to-end API data collection, EDA, preprocessing, and supervised machine learning across **20 global cities** and **10 years (2016–2025)** of daily historical weather data (**73,060 records**).
 
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Weather Landscape Banner"/>
+</p>
+
 ## Overview
 
 This project retrieves daily historical weather observations from the **Open-Meteo Historical Weather API** (ERA5/IFS reanalysis) and builds leakage-free, time-aware machine learning pipelines for two supervised tasks:
