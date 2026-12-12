@@ -24,6 +24,8 @@ This project retrieves daily historical weather observations from the **Open-Met
 - **Cyclical Encoding** (`sin`/`cos` for wind direction, day of year, month): Improved Ridge RMSE (`2.4403 → 2.4238 °C`), Logistic ROC-AUC (`0.9171 → 0.9180`), and HGB ROC-AUC (`0.9417 → 0.9431`).
 - **Causal Rolling-Window Features** (3-day & 7-day per-city stats + cyclical): Improved HGB Regression RMSE (`2.2430 → 2.2398 °C`) and HGB Classification ROC-AUC (`0.9417 → 0.9444`) & F1 (`0.8585 → 0.8608`).
 
+Slide-ready rationale, before/after metrics, and speaker notes for these techniques are in [Advanced_Techniques_Slides.md](Advanced_Techniques_Slides.md).
+
 ## Repository Structure
 
 ```text
